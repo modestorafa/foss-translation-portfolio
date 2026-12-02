@@ -3,8 +3,8 @@
 Professional public portfolio of FOSS localization and documentation
 contributions by Rafaela Modesto (Brazilian Portuguese, PT-BR).
 
-Live record: each project page carries its field set, decision log and
-evidence; the activity log is the daily ledger.
+Start with the [Localization Portfolio Overview](projects/index.md): it
+carries the whole picture, projects table included, in one page.
 
 ## Metrics
 
@@ -28,7 +28,7 @@ portfolio reviews.
 
 ## Directory structure
 
-- `projects/` — one page per project (status, percentages, evidence, lessons)
+- `projects/` — one page per project (status, percentages, evidence, lessons); `projects/index.md` is the overview table
 - `translation-decisions/` — terminology decision logs per project
 - `style-guides/` — the cross-project PT-BR style guide
 - `activity-log/` — dated work logs, one file per year
