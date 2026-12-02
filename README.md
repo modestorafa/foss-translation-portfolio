@@ -6,6 +6,18 @@ contributions by Rafaela Modesto (Brazilian Portuguese, PT-BR).
 Live record: each project page carries its field set, decision log and
 evidence; the activity log is the daily ledger.
 
+## Metrics
+
+Last updated: December 2026
+
+| Metric | Count |
+|---|---|
+| Projects actively translated | 1 |
+| Completed localizations | 0 |
+| Strings translated | 0 |
+| Strings reviewed | 0 |
+| Documentation contributions | 0 |
+
 ## Purpose
 
 Maintain an accurate public record of all localization work, keep terminology
@@ -33,3 +45,4 @@ portfolio reviews.
 - Activity log entries use: Date / Project / Strings translated / Strings
   reviewed / Documentation work / Time invested / Notes.
 - Favor completed projects over fragmented contributions.
+- The Metrics table above is updated monthly from the Weblate numbers.
