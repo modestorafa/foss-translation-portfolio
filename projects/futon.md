@@ -29,6 +29,19 @@ gender forms, keep tone concise and user-facing, use Weblate comments for
 ambiguous strings, and verify placeholders, tag balancing and plural forms
 before submitting.
 
+## Recognition targets
+
+Tracked so recognition is claimed as soon as it becomes eligible. Update
+status in the weekly Weblate sync.
+
+| Target | Status | How to claim |
+|---|---|---|
+| Translator credits | Not yet eligible | Automatic via Weblate commit attribution once translations merge upstream |
+| Weblate contributor profile | Not yet eligible | Appears on the project page's contributor list (currently 17 contributors); keep profile public, username TBD |
+| Contributor listing | Not yet eligible | Git history of AppFuton/Futon via Weblate commits; check CONTRIBUTORS-type files in the repo |
+| AUTHORS file inclusion | To verify | Check whether AppFuton/Futon keeps an AUTHORS/CONTRIBUTORS file; if manually maintained, request addition after a substantial batch |
+| Documentation contributor status | Not yet eligible | Manual/website contributions (futonapp.pages.dev) via pull request or discussion; claim credit in the PR |
+
 ## Lessons learned
 
 - TBD
