@@ -1,0 +1,35 @@
+# foss-translation-portfolio
+
+Professional public portfolio of FOSS localization and documentation
+contributions by Rafaela Modesto (Brazilian Portuguese, PT-BR).
+
+Live record: each project page carries its field set, decision log and
+evidence; the activity log is the daily ledger.
+
+## Purpose
+
+Maintain an accurate public record of all localization work, keep terminology
+consistent across projects, track completion progress, create evidence of
+contributions, and produce documentation suitable for scholarship,
+fellowship and employment applications, community recognition, and
+portfolio reviews.
+
+## Directory structure
+
+- `projects/` — one page per project (status, percentages, evidence, lessons)
+- `translation-decisions/` — terminology decision logs per project
+- `style-guides/` — the cross-project PT-BR style guide
+- `activity-log/` — dated work logs, one file per year
+- `screenshots/` — before/after interface evidence per project
+- `completed-projects/` — closing records for finished localizations
+- `recognition/` — translator credits, contributor listings, acknowledgements
+
+## Conventions
+
+- Every project page carries the full field set (see any file in `projects/`).
+- Every terminology decision is logged in the project decision file AND in
+  `style-guides/portuguese-brazil.md`. Changes to approved terms require a
+  documented reason.
+- Activity log entries use: Date / Project / Strings translated / Strings
+  reviewed / Documentation work / Time invested / Notes.
+- Favor completed projects over fragmented contributions.
