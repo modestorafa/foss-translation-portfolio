@@ -42,6 +42,26 @@ status in the weekly Weblate sync.
 | AUTHORS file inclusion | To verify | Check whether AppFuton/Futon keeps an AUTHORS/CONTRIBUTORS file; if manually maintained, request addition after a substantial batch |
 | Documentation contributor status | Not yet eligible | Manual/website contributions (futonapp.pages.dev) via pull request or discussion; claim credit in the PR |
 
+## Translation impact
+
+Impact statements, not raw volume. Written from evidence and updated as
+contributions land; nothing here claims work not yet done.
+
+- **Interface for a real user base:** Translated the PT-BR interface of
+  Futon, a free, open-source manga reader for Android, so Brazilian
+  Portuguese speakers can use the app entirely in their own language.
+  User-base size to verify (downloads/stars) before this line is used in
+  an application.
+- **Accessibility for Brazilian Portuguese speakers:** Closing the 299
+  untranslated PT-BR strings and fixing the 28 strings failing quality
+  checks removes the remaining English-only gaps for Brazilian users.
+  (Status: pending first contribution.)
+- **Terminology consistency through documented linguistic decisions:**
+  Maintains a documented PT-BR style guide and per-project decision logs
+  (see `translation-decisions/` and `style-guides/portuguese-brazil.md`),
+  so terminology stays consistent within the project and across the
+  portfolio.
+
 ## Lessons learned
 
 - TBD
